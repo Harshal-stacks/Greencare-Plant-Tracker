@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenCare Plant Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>GreenCare</h1>
+        <p>Simple plant care tracker</p>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h2>My Plants</h2>
+            <p>Total plants: <strong id="total-count">0</strong></p>
+            <p>Need watering: <strong id="due-count">0</strong></p>
+        </section>
+
+        <section class="controls">
+            <input type="text" id="search-input" placeholder="Search plants">
+            <select id="sort-select">
+                <option value="date">Sort by watering date</option>
+                <option value="name">Sort by name</option>
+            </select>
+        </section>
+
+        <section>
+            <h2>Plant List</h2>
+            <div id="plant-list">
+                <p>Loading plants...</p>
+            </div>
+        </section>
+
+        <section class="details">
+            <h2>Plant Details</h2>
+            <div id="plant-details">
+                <p>Select a plant to see its details.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>GreenCare Plant Tracker</p>
+    </footer>
+</body>
+</html>
